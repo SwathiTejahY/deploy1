@@ -41,7 +41,7 @@ np.random.seed(SEED)
 tf.random.set_seed(SEED)
 
 st.set_page_config(page_title="IoT IDS CNN–BiLSTM — 5,000 Row Profile", layout="wide")
-st.title("IoT Intrusion Detection — CNN–BiLSTM")
+st.title("IoT Intrusion Detection — RCNN–LSORD-BiLSTM")
 st.caption(
     "Resource-conscious profile capped at 5,000 rows. Upload one CSV benchmark at a time. "
     "Training runs only after you press Start."
