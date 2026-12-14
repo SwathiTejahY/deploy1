@@ -107,7 +107,7 @@ pipeline_steps = [
     "Data splitting",
     "Data preprocessing",
     "L1 feature selection",
-    "CNN feature extraction",
+    "RCNN feature extraction",
     "BiLSTM classification",
     "Model training",
     "Performance evaluation",
@@ -351,8 +351,8 @@ try:
     )
     progress.progress(48)
 
-    # 5. Small CNN–BiLSTM model.
-    render_pipeline(5, "Creating the CNN feature extractor")
+    # 5. Small RCNN–BiLSTM model.
+    render_pipeline(5, "Creating the RCNN feature extractor")
     n_classes = len(label_encoder.classes_)
     inputs = tf.keras.Input(shape=(n_features, 1))
     x = tf.keras.layers.Conv1D(conv_filters, 3, padding="same", activation="relu")(inputs)
@@ -371,10 +371,10 @@ try:
         metrics=["accuracy"]
     )
 
-    st.subheader("CNN–BiLSTM architecture")
+    st.subheader("RCNN–BiLSTM architecture")
     arch1, arch2 = st.columns(2)
     with arch1:
-        st.markdown("**CNN feature extractor**")
+        st.markdown("**RCNN feature extractor**")
         st.write(f"- Input: ({n_features}, 1)")
         st.write(f"- Conv1D filters: {conv_filters}; kernel size: 3")
         st.write("- ReLU activation; same padding")
@@ -392,10 +392,10 @@ try:
         st.code("\n".join(summary_lines), language="text")
     st.metric("Trainable model parameters", f"{model.count_params():,}")
     progress.progress(55)
-    render_pipeline(6, "BiLSTM sequence classifier added after the CNN feature extractor")
+    render_pipeline(6, "BiLSTM sequence classifier added after the RCNN feature extractor")
 
     # 6. Train with early stopping.
-    render_pipeline(7, "Training the CNN–BiLSTM model")
+    render_pipeline(7, "Training the RCNN–BiLSTM model")
     class_weight = None
     if use_class_weights:
         total = len(y_train)
