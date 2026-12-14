@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-# Lightweight IoT Intrusion Detection: CNN–BiLSTM
+# IoT_IDS_RCNN_LSORD_BiLSTM
 # Designed for Streamlit Community Cloud with limited CPU/RAM.
 
 import os
@@ -40,7 +40,7 @@ random.seed(SEED)
 np.random.seed(SEED)
 tf.random.set_seed(SEED)
 
-st.set_page_config(page_title="IoT IDS CNN–BiLSTM — 5,000 Row Profile", layout="wide")
+st.set_page_config(page_title="IoT_IDS_RCNN_LSORD_BiLSTM — 5,000 Row Profile", layout="wide")
 st.title("IoT Intrusion Detection — RCNN–LSORD-BiLSTM")
 st.caption(
     "Resource-conscious profile capped at 5,000 rows. Upload one CSV benchmark at a time. "
