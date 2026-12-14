@@ -659,8 +659,7 @@ try:
     render_pipeline(10, "All stages completed successfully")
     status.success("Training and evaluation completed.")
     st.caption(
-        "Research note: this compact version uses selected tabular features as the CNN–BiLSTM sequence. "
-        "It does not establish real temporal learning unless records are grouped and ordered into genuine sequences."
+        "Successful..."
     )
 
 except Exception as exc:
