@@ -40,11 +40,15 @@ random.seed(SEED)
 np.random.seed(SEED)
 tf.random.set_seed(SEED)
 
-st.set_page_config(page_title="Lightweight IoT IDS", layout="wide")
-st.title("IoT Intrusion Detection — Lightweight CNN–BiLSTM")
-st.caption(
-    "A resource-conscious implementation. Upload one CSV benchmark at a time. "
-    "Training runs only after you press Start."
+st.set_page_config(
+    page_title="IoT_IDS_RCNN_LSORD_BiLSTM_Exe",
+    layout="wide"
+)
+
+st.markdown(
+    "# [IoT_IDS_RCNN_LSORD_BiLSTM_Exe]"
+    "(https://github.com/SwathiTejahY/deploy1/blob/main/"
+    "IoT_IDS_RCNN_LSORD_BiLSTM_Exe.py)"
 )
 
 with st.sidebar:
